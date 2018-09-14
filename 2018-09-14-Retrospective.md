@@ -17,6 +17,7 @@ Successes
 * Most time spent pairing with Sam ever!(Matt)
 * Getting Faith set up with ssh and getting some experience with sshing into remote server +1
 * I was so touched(as usual) by the incredible warmth of your reception to the team(Faith)
+* Getting a retrospective on paper that people can add to(Matt)
 
 Suggestions
 -----------
