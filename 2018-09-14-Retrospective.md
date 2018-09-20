@@ -1,3 +1,7 @@
+[Audio recording](https://dl.dropbox.com/s/hdb6b3uzczh7ln1/AV%20Retrospective%20%28part%202%29-N1N8XAx0JTU.mp3?dl=0)
+
+[YouTube recording](https://youtu.be/N1N8XAx0JTU)
+
 Struggles
 ---------
 
