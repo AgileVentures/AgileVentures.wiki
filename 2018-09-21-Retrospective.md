@@ -1,4 +1,4 @@
-Last Week's Action Item
+Last Week's Action Items
 -----------
 
 * more upfront planning for sprints (matt)
