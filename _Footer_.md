@@ -1,1 +1,1 @@
-Testing: AgileVentures footer
+See our main site for more: https://www.agileventures.org
