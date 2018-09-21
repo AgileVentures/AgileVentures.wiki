@@ -16,7 +16,8 @@ Struggles
 
 * access to azure to create new users, analyze costs
 * spambots not being foiled by ConfirmEdit upgrade on NHSWiki
-* ...
+* deploying to shared box (drive full?) [michael]
+* confusion about event names/times on website one
 
 Successes
 ---------
