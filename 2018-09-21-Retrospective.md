@@ -18,6 +18,8 @@ Struggles
 * spambots not being foiled by ConfirmEdit upgrade on NHSWiki
 * deploying to shared box (drive full?) [michael]
 * confusion about event names/times on website one
+* Azure Sendgrid
+* HLP Wiki emailing activity
 
 Successes
 ---------
