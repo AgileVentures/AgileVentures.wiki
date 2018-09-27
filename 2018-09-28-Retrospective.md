@@ -1,0 +1,40 @@
+Last Week's Action Items
+-----------
+
+* more upfront planning for sprints (matt)
+* review of websiteone gemfile (matt)
+* synchronise sprinting weeks with Nick's availability
+* extract audio from youtube
+* must reduce the azure costs
+ --> work out how to measure them rather than waiting for bills
+* (sam) find michael information on setting up new dokku
+* (sam) ensure current dokku box has free space to run
+* look into how to auto-shutdown VM boxes
+* (sam) more notifications to folks who have regular meetings about sprint schedules
+* (michael) create AV retrospective meeting event and put kent beck scrum and async voter meetings on hold
+* (federico) reach out to events that seem not to be running to check if they can be removed from the calendar
+
+
+Struggles
+---------
+
+* dokku boxes going haywire and running out of space
+* ...
+
+Successes
+---------
+
+* 132reg dokku sorted so HarrowCN runs on dokku/azure
+* ...
+
+Suggestions
+-----------
+
+* avoid moving papers or making other unnecessary noises in the retrospective since we're podcasting it
+* ...
+
+
+Action Items
+------------
+
+* ...
