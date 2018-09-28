@@ -33,12 +33,14 @@ Successes
 * showed AV at open charities unconference
 * A lot of people joined the first day of the sprint
 * Got more comfortable working with dokku
+* Anthony Powell society signed off on MSAccess DB and paid remainder of fees
+* Anthony Powell society reviewed new website - inching to final stages
 * ...
 
 Suggestions
 -----------
 
-* avoid moving papers or making other unnecessary noises in the retrospective since we're podcasting it
+* Avoid moving papers or making other unnecessary noises in the retrospective since we're podcasting it
 * More organization
 * More time coding
 * Like the idea of having people sign up to Sprint during certain hours/days
