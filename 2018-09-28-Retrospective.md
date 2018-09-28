@@ -48,6 +48,7 @@ Suggestions
 * More time coding
 * Like the idea of having people sign up to Sprint during certain hours/days
 * Also, the idea of project owners getting involved with their projects
+* Websiteone feature pitch idea
 * ...
 
 
