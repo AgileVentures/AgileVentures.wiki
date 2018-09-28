@@ -21,6 +21,8 @@ Struggles
 * dokku boxes going haywire and running out of space
 * travis/dokku auto-deploy pain
 * webkit on localsupport install
+* dokku not allowing more than one root/ only one person can ssh into the box
+* organizing without knowing who or when ppl can work on issues and what others are interested in getting out of the sprints/what issues they want to work on. 
 * ...
 
 Successes
@@ -29,12 +31,18 @@ Successes
 * 132reg dokku sorted so HarrowCN runs on dokku/azure
 * localsupport heroku turned off saving $20 a month
 * showed AV at open charities unconference
+* A lot of people joined the first day of the sprint
+* Got more comfortable working with dokku
 * ...
 
 Suggestions
 -----------
 
 * avoid moving papers or making other unnecessary noises in the retrospective since we're podcasting it
+* More organization
+* More time coding
+* Like the idea of having people sign up to Sprint during certain hours/days
+* Also, the idea of project owners getting involved with their projects
 * ...
 
 
