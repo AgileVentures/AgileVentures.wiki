@@ -23,6 +23,7 @@ Struggles
 * webkit on localsupport install
 * dokku not allowing more than one root/ only one person can ssh into the box
 * organizing without knowing who or when ppl can work on issues and what others are interested in getting out of the sprints/what issues they want to work on. 
+* 404 errors on websiteone for folks signing up for premium mob
 * ...
 
 Successes
@@ -35,6 +36,8 @@ Successes
 * Got more comfortable working with dokku
 * Anthony Powell society signed off on MSAccess DB and paid remainder of fees
 * Anthony Powell society reviewed new website - inching to final stages
+* new premium mob members
+* harrow woodcraft site live
 * ...
 
 Suggestions
