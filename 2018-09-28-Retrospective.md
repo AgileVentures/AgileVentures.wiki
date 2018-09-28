@@ -19,12 +19,16 @@ Struggles
 ---------
 
 * dokku boxes going haywire and running out of space
+* travis/dokku auto-deploy pain
+* webkit on localsupport install
 * ...
 
 Successes
 ---------
 
 * 132reg dokku sorted so HarrowCN runs on dokku/azure
+* localsupport heroku turned off saving $20 a month
+* showed AV at open charities unconference
 * ...
 
 Suggestions
