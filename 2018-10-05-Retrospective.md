@@ -42,6 +42,7 @@ Successes
 * pairing with different developers from around the world
 * started new meetings on AV dashboard (python, d3, react)
 * matt meetup rubyfloripa
+* Social Prescribing email hour
 * ...
 
 Suggestions
