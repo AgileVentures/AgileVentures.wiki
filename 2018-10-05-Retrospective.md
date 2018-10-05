@@ -38,6 +38,7 @@ Successes
 * put in a pr to take a step forward on importing organizations from charity commissions api 
 * feeling supported by coworkers
 * pairing with different developers from around the world
+* started new meetings/sprinting on av-dashboard
 * ...
 
 Suggestions
