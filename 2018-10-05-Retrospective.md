@@ -20,6 +20,7 @@ Struggles
 
 * travis dokku
 * keeping up with the MOOC admin
+* generating AV reports
 * ...
 
 Successes
