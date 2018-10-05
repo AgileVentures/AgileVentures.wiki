@@ -18,6 +18,7 @@ Last Week's Action Items
 Struggles
 ---------
 
+* timekeeping
 * travis dokku
 * keeping up with the MOOC admin
 * generating AV reports
@@ -26,6 +27,7 @@ Struggles
 Successes
 ---------
 
+* matt starting so many great hangouts
 * deploying latest wso code
 * official mediawiki dokku setup
 * webdev mob
