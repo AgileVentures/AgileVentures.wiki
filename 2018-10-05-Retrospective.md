@@ -22,6 +22,7 @@ Struggles
 * travis dokku
 * keeping up with the MOOC admin
 * generating AV reports
+* official mediawiki dokku setup :stuck_out_tongue:
 * ...
 
 Successes
@@ -33,12 +34,16 @@ Successes
 * webdev mob
 * AV 2017 accounts
 * stripe trial length editing
+* started forms for hackathon sign ups
+* put in a pr to take a step forward on importing organizations from charity commissions api 
+* feeling supported by coworkers
+* pairing with different developers from around the world
 * ...
 
 Suggestions
 -----------
 
-* more sprint planning
+* more sprint planning +1
 * automating extraction of retro podcasts
 * ...
 
