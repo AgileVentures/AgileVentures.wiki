@@ -12,7 +12,7 @@ Last Week's Action Items
  - Create a form for sprints(participants, project owner)
  ---> less devops or work on feature first?
  ---> questions about experience, expectations, what ppl want to work on
- - Take snippet of Ryder's premium pitch to place on autostart websiteone
+ - Take snippet of [Ryder's premium pitch](https://youtu.be/1ymxIUX9Nfs) to place on autostart websiteone
  - Define hours for sprinting/shifts
 
 
