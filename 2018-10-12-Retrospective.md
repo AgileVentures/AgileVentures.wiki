@@ -28,6 +28,7 @@ Struggles
 * debugging struggles 
 * need to organize the sprint more
 * talking
+* attending sprints
 * ...
 
 Successes
@@ -38,16 +39,19 @@ Successes
   - automatic install of extensions on mediawiki official dokku instance
 * Social Prescribing Email hour went really well
 * Webdev mob on jekyll liquid templating was good
-* Websiteone meeting to clear out board in prep for sprint was good
+* algorithms mob
+* refactoring mob 
+* Websiteone 
+  - meeting to clear out board in prep for sprint was good
+  - automated podcast ripping
 * Got rid of webkit from localsupport
 * Harrow Women's Center 
   - computer working again
   - recorded podcast with them
 * AgileVentures charity on the softskills audio podcast
 * Peter has started a new event twitching his html, css
-* algorithms mob
-* refactoring mob 
-* podcast ripping
+* able to find time for AV sessions!!!! :-) :-) :-)
+* invite to be on the >code podcast
 * ...
 
 Suggestions
@@ -57,10 +61,25 @@ Suggestions
   - special site focused on webdev mob itself?
 * spend time organizing before the sprint starts
 * find code for refactoring from real project for refactoring mob
+* [direct thought importation](https://www.digitaltrends.com/cool-tech/brain-interface-game-of-tetris/)
+  - to avoid speaking
+  - needs to avoid sharing private thoughts
 * ...
 
 
 Action Items
 ------------
+
+* (matt) more organisation on the sprint
+  - meeting to review the responses from the form
+  - contacting people - inviting them to come to the starting scrum
+  - get an objective list of what to get done
+    - support all the people to get involved
+    - get all open work closed out
+    - set of premium related bugs <-- assign points
+
+* understand what sort of sprint we want
+  1. immediate coding - immediately pick from list of voted issues - or assigned an issue
+  2. start with a team scrum - everyone in the sprint is involved in voting on issues
 
 * ...
