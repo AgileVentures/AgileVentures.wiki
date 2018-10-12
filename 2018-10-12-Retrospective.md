@@ -22,7 +22,7 @@ Struggles
 ---------
 
 * information sharing
- - getting info to matt on charity commission api
+  - getting info to matt on charity commission api
 * Federico not around
   - c9 access
 * ...
