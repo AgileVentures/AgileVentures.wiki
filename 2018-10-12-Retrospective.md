@@ -5,7 +5,6 @@ Last Week's Action Items
   --> work out how to measure them rather than waiting for bills
 * (sam) ensure current dokku box has free space to run
 * look into how to auto-shutdown VM boxes
-* (federico) reach out to events that seem not to be running to check if they can be removed from the calendar
 * Sprint
   - get feedback on the sprints
   - Create a form for sprints(participants, project owner)
@@ -13,25 +12,42 @@ Last Week's Action Items
   ---> questions about experience, expectations, what ppl want to work on
   - Take snippet of Ryder's premium pitch to place on autostart websiteone
   - Define hours for sprinting/shifts
-* (sam) extract the start of the AVcommunity meeting for the vodafone funding thing
-* (sam) reach out to SHF about their non-running events
-* (sam) review form with matt
-* (sam) share with matt all the stuff about the LocalSupport charity api import
+* (sam) extract the start of the AVCommunity meeting for the vodafone funding thing
+* (sam) reach out to SHF about their non-running events DONE BY FEDERICO
+* (sam) review form with matt DONE
+* (sam) share with matt all the stuff about the LocalSupport charity api import DONE
 
 
 Struggles
 ---------
 
+* information sharing
+ - getting info to matt on charity commission api
+* Federico not around
+  - c9 access
 * ...
 
 Successes
 ---------
 
+* HLP 
+  - wiki emails working again (sendgrid)
+  - automatic install of extensions on mediawiki official dokku instance
+* Social Prescribing Email hour went really well
+* Webdev mob on jekyll liquid templating was good
+* Websiteone meeting to clear out board in prep for sprint was good
+* Got rid of webkit from localsupport
+* Harrow Women's Center 
+  - computer working again
+  - recorded podcast with them
+* AgileVentures charity on the softskills audio podcast
 * ...
 
 Suggestions
 -----------
 
+* Flyer local schools about webdev mob to get more stay at home parents signed up to Premium mob
+  - special site focused on webdev mob itself?
 * ...
 
 
