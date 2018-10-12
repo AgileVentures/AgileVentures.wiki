@@ -25,6 +25,8 @@ Struggles
   - getting info to matt on charity commission api
 * Federico not around
   - c9 access
+* debugging struggles 
+* need to organize the sprint more
 * ...
 
 Successes
@@ -41,6 +43,7 @@ Successes
   - computer working again
   - recorded podcast with them
 * AgileVentures charity on the softskills audio podcast
+* Peter has started a new event twitching his html, css
 * ...
 
 Suggestions
@@ -48,6 +51,7 @@ Suggestions
 
 * Flyer local schools about webdev mob to get more stay at home parents signed up to Premium mob
   - special site focused on webdev mob itself?
+* spend time organizing before the sprint starts
 * ...
 
 
