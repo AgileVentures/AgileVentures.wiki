@@ -32,16 +32,27 @@ Last Week's Action Items
 Struggles
 ---------
 
+* sam talking too much
+* not getting to the premium ticket in the WSO 
+* not having various station keeping tasks automated
+* not enough time!
 * ...
 
 Successes
 ---------
 
+* got github secrets out of github
+* pairing with lots of different people
+* some nice chats about paid projects
+* good NHS event on 
 * ...
 
 Suggestions
 -----------
 
+* more automation 
+  - av mentor assignment to reach out
+  - twitter/facebook reachout
 * ...
 
 
