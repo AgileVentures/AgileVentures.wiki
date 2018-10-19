@@ -61,6 +61,7 @@ Suggestions
 * start hackathons on the weekends?
  - 24hr, 36hr, 48hr continuous hackathons?
 * have more folks joining the course (weekend collab?)
+* sam provide guidance for weekend hackathons
 * ...
 
 
