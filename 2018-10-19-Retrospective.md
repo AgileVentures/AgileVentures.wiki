@@ -3,8 +3,8 @@ Last Week's Action Items
 
 * must reduce the azure costs
   --> work out how to measure them rather than waiting for bills
+  --> look into how to auto-shutdown VM boxes
 * (sam) ensure current dokku box has free space to run
-* look into how to auto-shutdown VM boxes
 * Sprint
   - get feedback on the sprints
   - Create a form for sprints(participants, project owner)
