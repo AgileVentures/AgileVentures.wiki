@@ -36,11 +36,15 @@ Last Week's Action Items
 Struggles
 ---------
 
+* took rather a long time to solve Jay's 
+* doing the accounts
 * ...
 
 Successes
 ---------
 
+* got to the bottom of Jay's students issue
+* vodafone submission
 * ...
 
 Suggestions
