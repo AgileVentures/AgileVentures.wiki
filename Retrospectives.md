@@ -4,3 +4,4 @@
 * [5th October 2018](2018-10-05-Retrospective)
 * [12th October 2018](2018-10-12-Retrospective)
 * [19th October 2018](2018-10-19-Retrospective)
+* [26th October 2018](2018-10-26-Retrospective)
