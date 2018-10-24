@@ -36,7 +36,7 @@ Last Week's Action Items
 Struggles
 ---------
 
-* took rather a long time to solve Jay's 
+* took rather a long time to solve Jay's student problem
 * doing the accounts
 * ...
 
