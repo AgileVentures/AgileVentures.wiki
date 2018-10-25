@@ -1,7 +1,7 @@
 Last Week's Action Items
 -----------
 
-* Take [snippet of Ryder's premium pitch](https://youtu.be/1ymxIUX9Nfs) to place on autostart websiteone
+* (Sam) Take [snippet of Ryder's premium pitch](https://youtu.be/1ymxIUX9Nfs) to place on autostart websiteone
 
 * understand what sort of sprints we want
   1. immediate coding - immediately pick from list of voted issues - or assigned an issue
@@ -11,7 +11,8 @@ Last Week's Action Items
   - ensure there are some screenshots
   - link to the page/url where the issue occurred
   - for PR ensure we are linked to the issue it fixes 
-* work out what is happening with mobs in metplus sprint
+
+* work out what is happening with mobs in metplus sprint !!!!!!!
 
 Struggles
 ---------
@@ -26,11 +27,18 @@ Successes
 
 * got to the bottom of Jay's students issue
 * completed getting all receipts for the accounts
+* deep learning mob went well 
+* nice chat with wikimedia team about possible consulting contract
+* busting blocks for acceptance tests of hangout notifier
 * ...
 
 Suggestions
 -----------
 
+* Sam might need to take Tuesdays for private projects
+* reach out to folks interested in helping organise sprints via slack
+* get folks interested in helping organising sprints all working on installing the codebase
+* make improving install process of codebase key goal of sprints
 * ...
 
 
