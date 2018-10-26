@@ -20,6 +20,10 @@ Struggles
 * took rather a long time to solve Jay's student problem
 * doing the accounts
 * missed vodafone submission deadline :-(
+* parsoid service still not configured correctly
+* acceptance tests for notification services
+* upgrading wso to rails 5.2 causes failures on all slackservices tests
+* still blocked on localsupport dokku autmated deploy
 * ...
 
 Successes
@@ -28,11 +32,13 @@ Successes
 * got to the bottom of Jay's students issue
 * completed getting all receipts for the accounts
 * deep learning mob went well 
-* nice chat with wikimedia team about a possible consulting contract
+* nice chat with wikimedia team about possible consulting contract
 * busting blocks for acceptance tests of hangout notifier
-* had a productive assessment preparation session(faith)
-* RFM weekly meeting went well, it was super productive for me(faith).
-* Paired more than usual this week(faith)
+* got passed the mediawiki admin blocker/can now sign in
+* got parsoid and visual editor installed for official mediawiki
+* still have prs coming for websiteone
+* new members joining meetings
+* pairing a lot with different people
 * ...
 
 Suggestions
@@ -42,7 +48,7 @@ Suggestions
 * reach out to folks interested in helping organise sprints via slack
 * get folks interested in helping organising sprints all working on installing the codebase
 * make improving install process of codebase key goal of sprints
-* 
+* InstallFest for MetPlus this weekend
 * ...
 
 
@@ -50,7 +56,7 @@ Action Items
 ------------
 
 * (sam) get matt access to AV team calendar
-* (faith)Increase my pairing time
+* (matt) 
 * ...
 
 
@@ -61,4 +67,4 @@ Ongoing Pain Points
   - work out how to measure them rather than waiting for bills
   - look into how to auto-shutdown VM boxes
 * (sam) ensure current dokku box has free space to run
-* (faith)I might not be available for the metplus install fest - Halloween party affairs getting all the attention.
+        -- can we run `docker system prune -a`?
