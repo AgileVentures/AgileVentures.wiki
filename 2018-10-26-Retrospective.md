@@ -24,6 +24,7 @@ Struggles
 * acceptance tests for notification services
 * upgrading wso to rails 5.2 causes failures on all slackservices tests
 * still blocked on localsupport dokku autmated deploy
+* Time management on my time
 * ...
 
 Successes
@@ -36,9 +37,16 @@ Successes
 * busting blocks for acceptance tests of hangout notifier
 * got passed the mediawiki admin blocker/can now sign in
 * got parsoid and visual editor installed for official mediawiki
-* still have prs coming for websiteone
+* still have prs coming in for websiteone
 * new members joining meetings
 * pairing a lot with different people
+* had a productive assessment preparation session(faith)
+* RFM weekly meeting went well, it was super productive for me(faith).
+* Paired more than usual this week(faith)
+* RFM PR
+* RFM Meeting - Website one
+* PR - Metlplus planning
+
 * ...
 
 Suggestions
@@ -56,7 +64,9 @@ Action Items
 ------------
 
 * (sam) get matt access to AV team calendar
-* (matt) 
+* (matt) send message about mob plan for next week
+* (faith)Increase my pairing time
+* (mike) Sprint planning, install, all that
 * ...
 
 
@@ -68,3 +78,4 @@ Ongoing Pain Points
   - look into how to auto-shutdown VM boxes
 * (sam) ensure current dokku box has free space to run
         -- can we run `docker system prune -a`?
+* (faith)I might not be available for the metplus install fest - Halloween party affairs getting all the attention.
