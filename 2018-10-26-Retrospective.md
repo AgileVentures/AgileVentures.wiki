@@ -23,8 +23,9 @@ Struggles
 * parsoid service still not configured correctly
 * acceptance tests for notification services
 * upgrading wso to rails 5.2 causes failures on all slackservices tests
-* still blocked on localsupport dokku autmated deploy
-* Time management on my time
+* still blocked on localsupport dokku automated deploy
+* Time management on my time +2
+* 
 * ...
 
 Successes
@@ -46,17 +47,24 @@ Successes
 * RFM PR
 * RFM Meeting - Website one
 * PR - Metlplus planning
-
+* clean out/prune docker system 
+* Hacktober shirt is on the way!!
+* put in first PRs to repo(open source)
+* More confidence in the last two weeks
 * ...
 
 Suggestions
 -----------
 
-* Sam might need to take Tuesdays for private projects
+* Sam might need to take Tuesdays for private projects -1(lol)
 * reach out to folks interested in helping organise sprints via slack
-* get folks interested in helping organising sprints all working on installing the codebase
+* get folks interested in helping organising sprints/ all working on installing the codebase
 * make improving install process of codebase key goal of sprints
 * InstallFest for MetPlus this weekend
+* video to explain how sprints work, get caught up
+* multiple hangouts(new, experienced, pr reviews)
+* sprint homework for ones that follow books
+* board to write algorithms out(drawing) and then code
 * ...
 
 
@@ -65,8 +73,9 @@ Action Items
 
 * (sam) get matt access to AV team calendar
 * (matt) send message about mob plan for next week
-* (faith)Increase my pairing time
+* (faith) Increase my pairing time
 * (mike) Sprint planning, install, all that
+* (matt) follow up with mike about issue/pr templates
 * ...
 
 
