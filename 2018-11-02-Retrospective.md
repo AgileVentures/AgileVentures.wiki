@@ -33,7 +33,9 @@ Struggles
 Successes
 ---------
 
-* got keys sorted on semaphore
+* got keys sorted on semaphore (automated deploys working)
+* got initial contact to big lottery funding
+* sam quietened by viewing hangout on video
 * got into finance account in harrow womens center
 * ...
 
