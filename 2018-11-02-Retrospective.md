@@ -4,23 +4,13 @@ Last Week's Action Items
 * (Sam) Take [snippet of Ryder's premium pitch](https://youtu.be/q_cT059CK48) from the [mob](https://youtu.be/1ymxIUX9Nfs) DONE!
   - place on autostart on websiteone 
 
-* understand what sort of sprints we want
-  1. immediate coding - immediately pick from list of voted issues - or assigned an issue
-  2. start with a team scrum - everyone in the sprint is involved in voting on issues
-
-* ensure github templates are good/followed
+* ensure github templates are good/followed STARTED
   - ensure there are some screenshots
   - link to the page/url where the issue occurred
   - for PR ensure we are linked to the issue it fixes 
 
-* (sam) get matt access to AV team calendar DONE
-* (matt) send message about mob plan for next week DONE
 * (faith) Increase my pairing time
-* (mike) Sprint planning, install, all that DONE
-* (matt) follow up with mike about issue/pr templates
 
-* (sam) ensure current dokku box has free space to run
-        -- can we run `docker system prune -a`? DONE
 
 Struggles
 ---------
@@ -32,6 +22,8 @@ Struggles
 * time changes!
 * rails 5 upgrade
 * sprinting is big group hanging out and just chatting
+* react mob time confusion
+* not enough time on successes in retrospective
 * ...
 
 Successes
@@ -41,7 +33,7 @@ Successes
 * got initial contact to big lottery funding
 * sam quietened by viewing hangout on video
 * got into finance account in harrow womens center
-* webdev mob
+* webdev mob (PRs from new folks)
 * meeting with chet on metplus project
 * joseph and matt as new mentors
 * contributing to metplus
@@ -63,7 +55,11 @@ Suggestions
 Action Items
 ------------
 
-
+* (sam) move 'Martin fowler' to 12:00 UTC
+* (sam) adjust slack notifications
+* (sam) get WSO ticket in to do slack advance notifications from WSO and remove slack reminders
+* (matt) finish listening to https://www.techdoneright.io/48
+* delete old apps from the metplus dokku
 * ...
 
 
@@ -74,3 +70,8 @@ Ongoing Pain Points
   - work out how to measure them rather than waiting for bills
   - look into how to auto-shutdown VM boxes
 
+* space concerns on dokku boxes
+
+* understand what sort of sprints we want
+  1. immediate coding - immediately pick from list of voted issues - or assigned an issue
+  2. start with a team scrum - everyone in the sprint is involved in voting on issues
