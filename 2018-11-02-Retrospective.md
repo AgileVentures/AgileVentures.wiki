@@ -2,7 +2,7 @@ Last Week's Action Items
 -----------
 
 * (Sam) Take [snippet of Ryder's premium pitch](https://youtu.be/q_cT059CK48) from the [mob](https://youtu.be/1ymxIUX9Nfs) DONE!
-- place on autostart on websiteone 
+  - place on autostart on websiteone 
 
 * understand what sort of sprints we want
   1. immediate coding - immediately pick from list of voted issues - or assigned an issue
