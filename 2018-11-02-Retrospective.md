@@ -40,6 +40,8 @@ Successes
 * joining the mobs
 * joining briar chat app development (first react app --> freecodecamp motivation)
 * learning about how gems can be used in rails, e.g. where they use gem for authentication in the metplus app (in contrast to Django)
+* helping Joseph start react mob
+* moved a few dokku apps to playground
 * ...
 
 Suggestions
@@ -60,6 +62,7 @@ Action Items
 * (sam) get WSO ticket in to do slack advance notifications from WSO and remove slack reminders
 * (matt) finish listening to https://www.techdoneright.io/48
 * delete old apps from the metplus dokku
+* get some webrtc solution to replace hangouts/jitsi
 * ...
 
 
