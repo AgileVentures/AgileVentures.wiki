@@ -29,6 +29,8 @@ Struggles
 * understanding metplus workflow
 * accounting
 * time changes!
+* rails 5 upgrade
+* sprinting is big group hanging out and just chatting
 * ...
 
 Successes
@@ -39,6 +41,12 @@ Successes
 * sam quietened by viewing hangout on video
 * got into finance account in harrow womens center
 * webdev mob
+* meeting with chet on metplus project
+* joseph and matt as new mentors
+* contributing to metplus
+* joining the mobs
+* joining briar chat app development (first react app --> freecodecamp motivation)
+* learning about how gems can be used in rails, e.g. where they use gem for authentication in the metplus app (in contrast to Django)
 * ...
 
 Suggestions
@@ -47,6 +55,7 @@ Suggestions
 * card game for meetings - listen to https://www.techdoneright.io/48
 * each person chooses who goes next in scrum
 * change time of scrums next week?
+* help people all feel included and not missing out if they are hanging out in sprint mob
 * ...
 
 
