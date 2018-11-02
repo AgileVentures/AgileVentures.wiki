@@ -28,6 +28,7 @@ Struggles
 * dokku boxes getting stuck
 * understanding metplus workflow
 * accounting
+* time changes!
 * ...
 
 Successes
@@ -37,6 +38,7 @@ Successes
 * got initial contact to big lottery funding
 * sam quietened by viewing hangout on video
 * got into finance account in harrow womens center
+* webdev mob
 * ...
 
 Suggestions
@@ -44,6 +46,7 @@ Suggestions
 
 * card game for meetings - listen to https://www.techdoneright.io/48
 * each person chooses who goes next in scrum
+* change time of scrums next week?
 * ...
 
 
