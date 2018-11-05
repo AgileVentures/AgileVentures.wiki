@@ -1,4 +1,4 @@
-* [9th November 2018](2018-11-02-Retrospective)
+* [9th November 2018](2018-11-09-Retrospective)
 * [2nd November 2018](2018-11-02-Retrospective)
 * [26th October 2018](2018-10-26-Retrospective)
 * [19th October 2018](2018-10-19-Retrospective)
