@@ -1,8 +1,16 @@
-* [14th September 2018](2018-09-14-Retrospective)
-* [21st September 2018](2018-09-21-Retrospective)
-* [28th September 2018](2018-09-28-Retrospective)
-* [5th October 2018](2018-10-05-Retrospective)
-* [12th October 2018](2018-10-12-Retrospective)
-* [19th October 2018](2018-10-19-Retrospective)
-* [26th October 2018](2018-10-26-Retrospective)
+* [9th November 2018](2018-11-02-Retrospective)
 * [2nd November 2018](2018-11-02-Retrospective)
+* [26th October 2018](2018-10-26-Retrospective)
+* [19th October 2018](2018-10-19-Retrospective)
+* [12th October 2018](2018-10-12-Retrospective)
+* [5th October 2018](2018-10-05-Retrospective)
+* [28th September 2018](2018-09-28-Retrospective)
+* [21st September 2018](2018-09-21-Retrospective)
+* [14th September 2018](2018-09-14-Retrospective)
+
+
+
+
+
+
+
