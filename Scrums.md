@@ -1,7 +1,13 @@
-* [24th October 2018](2018-10-24-Scrum)
-* [25th October 2018](2018-10-25-Scrum)
-
-* [29th October 2018](2018-10-29-Scrum)
-* [30th October 2018](2018-10-30-Scrum)
-
+* [5th November 2018](2018-11-05-Scrum)
 * [2nd November 2018](2018-11-02-Scrum)
+
+* [30th October 2018](2018-10-30-Scrum)
+* [29th October 2018](2018-10-29-Scrum)
+
+* [25th October 2018](2018-10-25-Scrum)
+* [24th October 2018](2018-10-24-Scrum)
+
+
+
+
+
