@@ -23,6 +23,8 @@ Struggles
 * finding time to meet up with Lara to sort APSoc website handover
 * getting quotes from three accountants
 * finding time to work on "emotional open source"
+* install issues rbenv/rvm/bundler
+* exhaustion
 * ...
 
 Successes
