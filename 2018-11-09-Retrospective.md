@@ -18,12 +18,21 @@ Struggles
 ---------
 
 * autograders
+* premium members downgrading
+* finding time to do reports on premiums and mobs for trustees
+* finding time to meet up with Lara to sort APSoc website handover
+* getting quotes from three accountants
+* finding time to work on "emotional open source"
 * ...
 
 Successes
 ---------
 
 * localsupport autodeploy process
+* finally met an NHS commissioner in person
+* good networking at Social Prescribing conference
+* Federico back
+* recruited two new trustees
 * ...
 
 Suggestions
