@@ -25,6 +25,10 @@ Struggles
 * finding time to work on "emotional open source"
 * install issues rbenv/rvm/bundler
 * exhaustion
+* websockets and authorisation
+* accidentally paying heroku lots of money for servers we don't need
+* rails 5.2 upgrade for websiteone
+* not enough time in the day
 * ...
 
 Successes
@@ -35,11 +39,18 @@ Successes
 * good networking at Social Prescribing conference
 * Federico back
 * recruited two new trustees
+* localsupport staging server up and documented
+* AV dashboard on new box
+* metplus PR in to show chet the dynamic updates
+* progress on briar
+* progress on the dokku nhs site
+* getting more comfortable with dokku
 * ...
 
 Suggestions
 -----------
 
+* fix nhs back end to get onto front end
 * ...
 
 
