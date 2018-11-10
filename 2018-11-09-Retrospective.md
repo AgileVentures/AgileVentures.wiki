@@ -10,7 +10,7 @@ Last Week's Action Items
 
 * (sam) get WSO ticket in to do slack advance notifications from WSO and remove slack reminders
 * (matt) finish listening to https://www.techdoneright.io/48
-* delete old apps from the metplus dokku
+* delete old apps from the metplus dokku STARTED
 * get some webrtc solution to replace hangouts/jitsi
 
 
@@ -51,12 +51,13 @@ Suggestions
 -----------
 
 * fix nhs back end to get onto front end
+* start nhs sprint on devops
 * ...
 
 
 Action Items
 ------------
-
+* Create a channel to organise developers interested in sprinting next week. 
 * ...
 
 
