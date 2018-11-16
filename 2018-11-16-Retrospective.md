@@ -24,12 +24,14 @@ Struggles
 * getting irritated with each other in the sprint
 * poor naming on bitnami instances
 * lack of monitoring on nhswiki
+* sam talking too fast
 * ...
 
 Successes
 ---------
 
 * visual editor and file system all working for hlpwiki!
+* new dokku hlpwiki live!
 * ...
 
 Suggestions
