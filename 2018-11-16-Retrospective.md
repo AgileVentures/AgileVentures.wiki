@@ -25,6 +25,7 @@ Struggles
 * poor naming on bitnami instances
 * lack of monitoring on nhswiki
 * sam talking too fast
+* difficult to feel useful in the sprint
 * ...
 
 Successes
@@ -32,6 +33,8 @@ Successes
 
 * visual editor and file system all working for hlpwiki!
 * new dokku hlpwiki live!
+* good webdev mob
+* cookie warning live on hlpwiki
 * ...
 
 Suggestions
@@ -42,6 +45,7 @@ Suggestions
 * sprint on localsupport to include charity commision api completion
 * form for other projects to sign up for sprints (RFM, SHF, PhoenixOne)
 * find some money to allow us to contract at least two more people
+* maximizing efficiency of how folks are working on things
 * ...
 
 
