@@ -1,16 +1,28 @@
+* [20th November 2018](2018-11-20-Scrum)
+
+
+***
+
+
 * [16th November 2018](2018-11-16-Scrum)
 * [15th November 2018](2018-11-15-Scrum)
 * [14th November 2018](2018-11-14-Scrum)
 * [13th November 2018](2018-11-13-Scrum)
 * [12th November 2018](2018-11-12-Scrum)
 
+***
+
 
 * [7th November 2018](2018-11-07-Scrum)
 * [5th November 2018](2018-11-05-Scrum)
 * [2nd November 2018](2018-11-02-Scrum)
 
+***
+
 * [30th October 2018](2018-10-30-Scrum)
 * [29th October 2018](2018-10-29-Scrum)
+
+***
 
 * [25th October 2018](2018-10-25-Scrum)
 * [24th October 2018](2018-10-24-Scrum)
