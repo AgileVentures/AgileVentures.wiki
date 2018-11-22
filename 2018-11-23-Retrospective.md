@@ -9,6 +9,8 @@ Struggles
 * accounting
 * forgetting about meetings
 * not having enough money
+* spending too much time in meetings/work balance
+* eating lunch too late in the day/losing energy
 * ...
 
 Successes
@@ -16,11 +18,13 @@ Successes
 
 * great meetings with NHS client
 * cleared up NHS and WSO boards a bit
+* worked on nhs wiki client priorities
+* good mobs
 * ...
 
 Suggestions
 -----------
-
+* find more time for coding
 * ...
 
 
