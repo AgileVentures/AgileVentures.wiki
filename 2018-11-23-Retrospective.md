@@ -11,25 +11,61 @@ Struggles
 * not having enough money
 * spending too much time in meetings/work balance
 * eating lunch too late in the day/losing energy
+* fraughtness
+* slow progress on agile dev mob
+* being unclear how much time to invest in each thing
+* fear of losing matt's awesomeness
+* bots are back on nhswiki
+* no progress on emotional open source
 * ...
 
 Successes
 ---------
 
 * great meetings with NHS client
+  - they love SP email hour
 * cleared up NHS and WSO boards a bit
 * worked on nhs wiki client priorities
 * good mobs
+* good pairing with Ryder on metplus
+  - joao unblocked us getting token
+* new accountant seems good
+* new description for metplus gone live
+* realising things are never done and that it's all about the journey
+* got location data from commissioner and Community Interest Company (CIC)
+* successfully created a project
 * ...
 
 Suggestions
 -----------
 * find more time for coding
+* focus on #sprint-planning channel
+* ranking the devops priorities
+  - work out priorities ....?
+* fewer meetings for matt
+* adjust the sprint flow?
+  - mob every two weeks can lose focus --> need two hour mobs
+* sprints
+  - newsletter/marketing
+  - localsupport --> new directions
+  - rfm
+  - shf
+  - phoenixone
+* work out who funds us
+  - existing
+    - NHSWiki <-- HLP
+    - Premium members
+    - Metplus
+    - Autograders
+  - possible
+    - localsupport mapping?
+    - grants? (blocked by accounts)
 * ...
 
 
 Action Items
 ------------
+* create board for matt
 * ...
 
 
