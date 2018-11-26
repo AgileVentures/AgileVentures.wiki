@@ -1,3 +1,7 @@
+* [26th November 2018](2018-11-26-Scrum)
+
+***
+
 * [23rd November 2018](2018-11-23-Scrum)
 * [22nd November 2018](2018-11-22-Scrum)
 * [21st November 2018](2018-11-21-Scrum)
