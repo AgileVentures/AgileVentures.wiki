@@ -7,11 +7,15 @@ Struggles
 ---------
 
 * family unwell
+* losing sleep over challenges outside work
+* devops backlog getting in way of releasing new features on websiteone
+* no space to get to premium members review
 * ...
 
 Successes
 ---------
 
+* got bank reconciliation done for the accounts
 * got the new projects page live
 * some progress on rails caching for the events page
 * gave transparency talk to open charities meetup
