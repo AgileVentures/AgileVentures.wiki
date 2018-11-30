@@ -1,4 +1,5 @@
 * [30th November 2018](2018-11-30-Scrum)
+* [29th November 2018](2018-11-29-Scrum)
 * [28th November 2018](2018-11-28-Scrum)
 * [27th November 2018](2018-11-27-Scrum)
 * [26th November 2018](2018-11-26-Scrum)
