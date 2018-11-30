@@ -10,6 +10,9 @@ Struggles
 * losing sleep over challenges outside work
 * devops backlog getting in way of releasing new features on websiteone
 * no space to get to premium members review
+* enabling cors events api
+* grape api subscriptions blocking us from merging
+* cleaning up Dockerfile/running out of space avp-dokku
 * ...
 
 Successes
@@ -17,22 +20,31 @@ Successes
 
 * got bank reconciliation done for the accounts
 * got the new projects page live
-* some progress on rails caching for the events page
+* some progress on rails caching for the events page +1 don't be modest
 * gave transparency talk to open charities meetup
 * got to Franco-British Data Society meeting
 * made mapping prototypes for SP related folks
+* sprint was a success
+* React frontend sprint simultaneously
+* WebsiteOne develop on dokku
+* productive meeting with human connection
 * ...
 
 Suggestions
 -----------
 * a localsupport charity commission api sprint?
-* stop doing sprints and get back to normal?
+  - add imported_at columns to database for import jobs
+  - titleize title of charities
+* stop doing sprints and get back to normal? -1
+* review how long till invalid caching
+* create websitone staging and production and migrate to dokku
+* 
 * ...
 
 
 Action Items
 ------------
-
+Replace websiteone frontend with React by Christmas
 * ...
 
 
