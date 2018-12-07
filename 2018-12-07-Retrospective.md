@@ -22,6 +22,7 @@ Successes
 * helped womens centre get access to their old emails
 * got NHS trello board all sorted
 * second round meeting with NHS commissioner all set up
+* Nick added a new sarcastic clapping emoji
 * ...
 
 Suggestions
