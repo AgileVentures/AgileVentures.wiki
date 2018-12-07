@@ -10,6 +10,9 @@ Struggles
 * unwell
 * obsessing over marvel characters
 * worrying about money, lack of money
+* using google calendar to manage client meetings
+* failing to eat on Fridays --> too many mobs on Fridays?
+* concern that handling space on dokku boxes might be a manual task
 * ...
 
 Successes
@@ -23,11 +26,16 @@ Successes
 * got NHS trello board all sorted
 * second round meeting with NHS commissioner all set up
 * Nick added a new sarcastic clapping emoji
+* another active Social Prescribing email hour
+* API endpoints setup
+* moving towards xmas delivery of the react front end and increasing test coverage
+  - removing events list under the calendar
+* smooth delivery to production of NHS wiki updates 
 * ...
 
 Suggestions
 -----------
-* 
+* move some mobs around? e.g. The react mob?
 * ...
 
 
