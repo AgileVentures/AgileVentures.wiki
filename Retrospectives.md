@@ -1,3 +1,4 @@
+* [7th December 2018](2018-12-07-Retrospective)
 * [30th November 2018](2018-11-30-Retrospective)
 * [23rd November 2018](2018-11-23-Retrospective)
 * [16th November 2018](2018-11-16-Retrospective)
