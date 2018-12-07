@@ -21,6 +21,7 @@ Successes
 * reviewed more of automated premium in deep learning mob
 * helped womens centre get access to their old emails
 * got NHS trello board all sorted
+* second round meeting with NHS commissioner all set up
 * ...
 
 Suggestions
