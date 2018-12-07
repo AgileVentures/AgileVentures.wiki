@@ -38,13 +38,12 @@ Suggestions
 * stop doing sprints and get back to normal? -1
 * review how long till invalid caching
 * create websitone staging and production and migrate to dokku
-* 
 * ...
 
 
 Action Items
 ------------
-Replace websiteone frontend with React by Christmas
+* Replace websiteone frontend with React by Christmas
 * ...
 
 
