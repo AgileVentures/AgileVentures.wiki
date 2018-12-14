@@ -1,4 +1,4 @@
-
+* [14th December 2018](2018-12-14-Scrum)
 * [13th December 2018](2018-12-13-Scrum)
 * [12th December 2018](2018-12-12-Scrum)
 * [11th December 2018](2018-12-11-Scrum)
