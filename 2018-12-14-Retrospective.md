@@ -10,6 +10,9 @@ Struggles
 ---------
 
 * getting distracted by react
+* byebug time out issues --> rack timeout? 
+* premium sign up paypal fails
+* not as much react as would have liked
 * ...
 
 Successes
@@ -19,11 +22,20 @@ Successes
 * getting to the local welcome event
 * Nick's amazing work on the events query speed
 * Daniel's amazing video wall
+* did proposal for community mapping
+* did draft of London wide data directory
+* Sandra started on nesta proposal
+* new premium members signing up
+* daily kick off +1
+* spending more time with family away from computer
+* getting used to project managers
+* wrapping up the anvil interviews +1
 * ...
 
 Suggestions
 -----------
-*
+* more sprints in the new year 
+* ensure rack-timeout from development 
 * ...
 
 
