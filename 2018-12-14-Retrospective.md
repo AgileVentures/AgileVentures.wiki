@@ -2,17 +2,22 @@ Last Week's Action Items
 -----------
 
 * Replace websiteone frontend with React by Christmas
-* Review how long till invalid caching
+* Review how long till invalid caching DONE
 * (mike) run a python flask mob?
-* (federico) create twitch channel for AV
+* (federico) create twitch channel for AgileVentures
 
 Struggles
 ---------
 
-* getting distracted by react
+* getting distracted by react 
 * byebug time out issues --> rack timeout? 
 * premium sign up paypal fails
-* not as much react as would have liked
+* not as much achieved with react as would have liked
+* getting on top of the metplus project
+  - need more consolidation on created components?
+  - moving towards smaller chunks and PRs
+* not enough praise from federico for nick during retrospective, so far
+* name confusion between brian and nick
 * ...
 
 Successes
@@ -20,28 +25,37 @@ Successes
 
 * sorting out the Harrow Women's Centre email and domain
 * getting to the local welcome event
-* Nick's amazing work on the events query speed
+* Nick's amazing work on the events query speed +100000000000
 * Daniel's amazing video wall
 * did proposal for community mapping
 * did draft of London wide data directory
 * Sandra started on nesta proposal
 * new premium members signing up
-* daily kick off +1
-* spending more time with family away from computer
+* daily CODE kick off scrum +2 (was the what are you going to work on scrum, WAYG2WO)
+  - spotify intro/outro
+* spending more time with family away from computer +1
 * getting used to project managers
 * wrapping up the anvil interviews +1
 * ...
 
 Suggestions
 -----------
-* more sprints in the new year 
+* more sprints in the new year +1
+  - localsupport sprint? charity commission api
+  - premium data/flow sprint
+* form for project managers to sign up sprints
+* got to get to grips with metplus project
+* cloning matt & sam
+  - get more money to pay for more folks like matt & sam
 * ensure rack-timeout from development 
+* human connection sprint
+  
 * ...
 
 
 Action Items
 ------------
-
+* make a sprint plan for January?
 * ...
 
 
