@@ -9,13 +9,16 @@ Last Week's Action Items
 Struggles
 ---------
 
-* 
+* getting distracted by react
 * ...
 
 Successes
 ---------
 
-* 
+* sorting out the Harrow Women's Centre email and domain
+* getting to the local welcome event
+* Nick's amazing work on the events query speed
+* Daniel's amazing video wall
 * ...
 
 Suggestions
