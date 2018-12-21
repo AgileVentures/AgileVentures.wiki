@@ -15,12 +15,22 @@ Struggles
 * still haven't completed trustee reports
 * haven't got sponsor or normal newsletter out
 * haven't been able to catch up on previous retro recordings
+* getting metplus meetings setup
+* managing the metplus devops
 * ...
 
 Successes
 ---------
 
 * Human Connection deal
+* making progress on the metplus devops
+* getting the nesta application in
+* fixing womenscentre email/website
+* doing CSS layout for womencentre
+* getting the accounts done
+* getting free private repos from github
+* making progress on the KCSC mapping project
+* getting the sponor/premium data approximately up to date
 * ...
 
 Suggestions
