@@ -17,6 +17,10 @@ Struggles
 * haven't been able to catch up on previous retro recordings
 * getting metplus meetings setup
 * managing the metplus devops
+* react testing
+* test driving stuff
+* people who want tests for everything
+* not where I want to be in terms of coding
 * ...
 
 Successes
@@ -31,6 +35,9 @@ Successes
 * getting free private repos from github
 * making progress on the KCSC mapping project
 * getting the sponor/premium data approximately up to date
+* beautiful users page in react
+* project management for the agileventures react frontend
+* matt is trying to fly on his own
 * ...
 
 Suggestions
@@ -38,6 +45,7 @@ Suggestions
 * carefully measuring how much space we have on boxes and what the savings are from dockerizing and turning that into actual financial estimates of saving in order to inform when to dockerize
   - e.g. focus on moving Automated Premium to a shared box so that we can turn off an entire box
 * ensure high level of focus on sharing admin burden and automating as much as possible
+* merge more stuff in
 * ...
 
 
