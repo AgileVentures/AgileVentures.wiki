@@ -11,6 +11,10 @@ Struggles
 ---------
 
 * measuring
+* admin overhead for accounts and premium member status
+* still haven't completed trustee reports
+* haven't got sponsor or normal newsletter out
+* haven't been able to catch up on previous retro recordings
 * ...
 
 Successes
@@ -21,7 +25,9 @@ Successes
 
 Suggestions
 -----------
-* more measuring
+* carefully measuring how much space we have on boxes and what the savings are from dockerizing and turning that into actual financial estimates of saving in order to inform when to dockerize
+  - e.g. focus on moving Automated Premium to a shared box so that we can turn off an entire box
+* ensure high level of focus on sharing admin burden and automating as much as possible
 * ...
 
 
