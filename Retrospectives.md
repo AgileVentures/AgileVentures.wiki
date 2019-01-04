@@ -1,3 +1,8 @@
+* [4th January 2019](2019-01-04-Retrospective)
+
+
+*************
+
 * [21st December 2018](2018-12-21-Retrospective)
 * [14th December 2018](2018-12-14-Retrospective)
 * [7th December 2018](2018-12-07-Retrospective)
