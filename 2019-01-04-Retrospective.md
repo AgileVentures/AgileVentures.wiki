@@ -2,6 +2,7 @@ Previous Action Items
 ------------------------
 
 * (mike) run a python flask mob? (related to AV Dashboard)
+  - come up with a date, time
 * (federico) create twitch channel for AgileVentures DONE https://www.twitch.tv/agileventures
 * make a sprint plan for January?
   - possible sprint topics
@@ -27,19 +28,30 @@ Struggles
 
 * premium admin
 * health (mental and physical)
+  - https://itunes.apple.com/gb/podcast/emotional-cripples/id1377112545
 * emotions
 * wordpress
+  - Anthony Powell Society
+  - private project
+  - webdev mob want to learn about wordpress
+* netlifyCMS
 * spit and polish on local charities podcast
-* working on emotional open source book
+* working on the emotional open source book
 * communication
-* going live on twitch
+* going live on twitch: https://www.twitch.tv/agileventures
 * sam's sound quality
 * connecting to zoom
+* things are sometimes so much more complex than they first seemed
+  - matt mentioned react front end
+  - Joseph saying adding a font to his book website
+* people who dismiss potentially hard tech things as being easy (in the tech community at large)
 * ...
 
 Successes
 ---------
 
+* Mike found Day planning and review was helpful
+  - but finds he has been giving himself too much to handle
 * Great Human Connection meeting
 * working on human connection 
 * Deploying MetPlus before Xmas
@@ -52,24 +64,37 @@ Successes
 * PR into RSpec https://github.com/rspec/rspec-core/pull/2586
 * good F2F with Ryder
 * good small SP email hour
-* streaming to twitch
+* streaming to twitch: https://www.twitch.tv/agileventures
 * third day of row pairing with Koustubh
 * connected to zoom
 * through AV connections, got a job
 * new back preserving chair
+* lots of mobs and contributors
+* great message of thanks from Federico
+* joseph almost wrote 3/4 of book
 * ...
 
 Suggestions
 -----------
 * more premium admin/outreach sessions
+  - AlexChan should join
 * first sprint on newsletter
-* joseph should eat more
+* we should all take breaks in order to eat
+  - for health and wellbeing
+  - or have longer breaks between sessions
+* promote https://www.twitch.tv/agileventures
+* more special guests in live twitch
+* matt should write a book on work/learn/balance
+* agile book development - write book based on pre-orders
 * ...
 
 
 Action Items
 ------------
-
+* assign responsibility for intro music to someone for next week
+* (federico) what are our numbers for azure sponsorship?
+* (sam) find a good time for premium admin/outreach sessions (use private videos?)
+* (sam) listen to rain music - before family supper
 * ...
 
 
