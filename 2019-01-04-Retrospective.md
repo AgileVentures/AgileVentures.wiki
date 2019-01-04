@@ -45,6 +45,7 @@ Successes
 * super fast events page on WSO (thanks again Nick)
 * new Ethereum mob
 * doing a premium admin/outreach meeting
+* PR into RSpec https://github.com/rspec/rspec-core/pull/2586
 * ...
 
 Suggestions
