@@ -32,12 +32,16 @@ Struggles
 * spit and polish on local charities podcast
 * working on emotional open source book
 * communication
+* going live on twitch
+* sam's sound quality
+* connecting to zoom
 * ...
 
 Successes
 ---------
 
 * Great Human Connection meeting
+* working on human connection 
 * Deploying MetPlus before Xmas
 * Discovering Wednesday
 * Lots of folks participating in AV this year
@@ -46,12 +50,20 @@ Successes
 * new Ethereum mob
 * doing a premium admin/outreach meeting
 * PR into RSpec https://github.com/rspec/rspec-core/pull/2586
+* good F2F with Ryder
+* good small SP email hour
+* streaming to twitch
+* third day of row pairing with Koustubh
+* connected to zoom
+* through AV connections, got a job
+* new back preserving chair
 * ...
 
 Suggestions
 -----------
 * more premium admin/outreach sessions
 * first sprint on newsletter
+* joseph should eat more
 * ...
 
 
