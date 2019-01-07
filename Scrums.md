@@ -1,3 +1,11 @@
+* [11th January 2019](2019-01-11-Scrum)
+* [10th January 2019](2019-01-10-Scrum)
+* [9th January 2019](2019-01-09-Scrum)
+* [8th January 2019](2019-01-08-Scrum)
+* [7th January 2019](2019-01-07-Scrum)
+
+***
+
 * [4th January 2019](2019-01-04-Scrum)
 * [3rd January 2019](2019-01-03-Scrum)
 * [2nd January 2019](2019-01-02-Scrum)
