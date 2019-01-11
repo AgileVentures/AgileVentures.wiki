@@ -31,6 +31,7 @@ Struggles
 ---------
 
 * eye strain
+* remembering what happened this week
 * ...
 
 Successes
@@ -39,6 +40,7 @@ Successes
 * APSoc progress
 * Good NHS meetings
 * Good HC meeting
+* Accounts completed!
 * ...
 
 Suggestions
