@@ -30,17 +30,28 @@ Previous Action Items
 
 Struggles
 ---------
-* 
+* crime
+* deploying rails prod/staging diffs
+* finding time to sprint
+* funding
+* communication
+* emotions
+* time
 * ...
 
 Successes
 ---------
-* 
+* fixed paypal bug
+* got at least two premium admin issues processed
+* sam on >code
+* good NHS event
+* NHS funding possibilities
 * ...
 
 Suggestions
 -----------
-* 
+* give up on sprints?
+* have sprinters not attend mobs
 * ...
 
 
