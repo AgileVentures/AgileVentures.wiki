@@ -37,21 +37,29 @@ Struggles
 * communication
 * emotions
 * time
+* matt and sam not enough time pairing
+* missed external meetings due to too much AV and oversleeping
 * ...
 
 Successes
 ---------
 * fixed paypal bug
+* WSO FE PRs on the way to being merged for login and signup pages
+* good devops sessions with Koustubh
+  - debugging amounts of RAM on the boxes
+* Matt paired with Robert on HC
 * got at least two premium admin issues processed
 * sam on >code
 * good NHS event
 * NHS funding possibilities
+* got peter and mike and rachit in the sing for needs project and they did lots of good work this week
 * ...
 
 Suggestions
 -----------
 * give up on sprints?
 * have sprinters not attend mobs
+* 
 * ...
 
 
