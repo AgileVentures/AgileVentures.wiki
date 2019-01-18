@@ -1,9 +1,6 @@
 Previous Action Items
 ------------------------
 
-* (mike) run a python flask mob? (related to AV Dashboard)
-  - come up with a date, time
-* (federico) create twitch channel for AgileVentures DONE https://www.twitch.tv/agileventures
 * make a sprint plan for January?
   - possible sprint topics
     - local support/charity api
@@ -16,22 +13,17 @@ Previous Action Items
     - 28th Jan human connection(?)
     - 11th Feb ?
 
-* (everyone) focus on our successes and have a great holidays
 * (someone) bring music to the next retrospective
   - intro and outro
-* (everyone - who wants) take next week off
-* (sam) carefully measuring how much space we have on boxes and what the savings are from dockerizing and turning that into actual financial estimates of saving in order to inform when to dockerize
-  - e.g. focus on moving Automated Premium to a shared box so that we can turn off an entire box
+
 * assign responsibility for intro music to someone for next week
-* (federico) what are our numbers for azure sponsorship? DONEish
-* (sam) find a good time for premium admin/outreach sessions (use private videos?) SPRINTING NEXT WEEK
-* (sam) listen to rain music - before family supper (?)
-* shut down any apps/VMs we can
 
 Struggles
 ---------
 * crime
+ - [hotel in kenya attack](https://edition.cnn.com/2019/01/16/africa/kenya-hotel-complex-terror-attack/index.html)
 * deploying rails prod/staging diffs
+* deploying AVP involved some struggles
 * finding time to sprint
 * funding
 * communication
@@ -39,32 +31,58 @@ Struggles
 * time
 * matt and sam not enough time pairing
 * missed external meetings due to too much AV and oversleeping
+* waking up - missed some mob
+* challenge of finding the right time to pair
+  - Joseph missed an anvil meeting (there was some confusion)
+* task focus in meetings
 * ...
 
 Successes
 ---------
-* fixed paypal bug
+* snowball microphone
+* fixed paypal bug (ish)
+* got better understanding on payments on WSO
 * WSO FE PRs on the way to being merged for login and signup pages
 * good devops sessions with Koustubh
   - debugging amounts of RAM on the boxes
 * Matt paired with Robert on HC
 * got at least two premium admin issues processed
-* sam on >code
+* sam on >code podcast
 * good NHS event
 * NHS funding possibilities
-* got peter and mike and rachit in the sing for needs project and they did lots of good work this week
+* got peter and mike and rachit in the SingForNeeds project and they did lots of good work this week
+  - singforneeds.org
+  - found a new devops guy (Joseph) - deploying to google cloud platform
 * ...
 
 Suggestions
 -----------
 * give up on sprints?
+  - sprint costs
+    - might get burnt out on one thing (in absence of variety)
+    - hyperfocus on one thing leads to dropping the ball on other things?
+    - mobs that go bi-weekly to accomodate sprints suffer a lack of focus and progress
+    - lack of flexibility in the sprint week
+  - sprint benefits
+    - some really tricky problems were fixed (HLP wiki deploy framework), perhaps just sooner?
+    - helps people focus on particular problems
+    - can help get folks started on a project?
+    - good for job-hunters to know what a sprint is, be able to talk about it
+    - can take on tasks that sometimes would feel impossible/intractable
 * have sprinters not attend mobs
-* 
+* turning on and off apps that we are not using
+  - can we do that on dokku azure (like we do on heroku)
+* early fridays to spend time with loved ones
+* fewer meetings
+* ritalin?
+* try https://zeit.co/pricing
+* try dev apps on google hosting (GCP)
 * ...
 
 
 Action Items
 ------------
+* further analysis of the azure cost data - what gives us savings
 * ...
 
 
