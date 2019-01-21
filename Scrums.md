@@ -1,7 +1,7 @@
-* [18th January 2019](2019-01-18-Scrum)
-* [17th January 2019](2019-01-17-Scrum)
-* [16th January 2019](2019-01-16-Scrum)
-* [15th January 2019](2019-01-15-Scrum)
+* [25th January 2019](2019-01-25-Scrum)
+* [24th January 2019](2019-01-24-Scrum)
+* [23rd January 2019](2019-01-23-Scrum)
+* [22nd January 2019](2019-01-22-Scrum)
 * [21st January 2019](2019-01-21-Scrum)
 
 ***
