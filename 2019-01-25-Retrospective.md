@@ -21,13 +21,20 @@ Previous Action Items
 
 Struggles
 ---------
+* too many meetings, not enough coding
+* meetings too long
+* not enough tasks completed
+* postgresql can be tricky
+* missing documentation
 * listening to previous podcast
+  - ripping the retro not yet automated
 * interrupting each other in hangouts
 * keeping calm 
 * slow going on getting funding budgets out
 * not having a US bank account
 * SP email hour - emails only from Sam :-/
 * can't find harrow womens centre domains in godaddy ...
+* new developers getting a job
 * ...
 
 Successes
@@ -41,11 +48,22 @@ Successes
 * great webdev mob and another person inquiring about joining
 * possibility of funding from harrow womens centre
 * cancelled meetup and wix charges
+* got PRs into the singforneeds +1
+* good contributing to projects that haven't got to for a while
+  - getting comfortable with HC coding
+  - progress on localsupport/charity support
+  - progress on websiteone backend
+* daily code kickoff going well and great fun!
+  - nick joined three days this week
 * ...
 
 Suggestions
 -----------
 * could we have single day sprints? mobs?
+* more pairing with federico
+* use google cloud forever free
+* continue getting good sleep, drinking water and exercises
+* start work on jamstack.org projects
 * ...
 
 
