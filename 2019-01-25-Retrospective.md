@@ -26,6 +26,7 @@ Struggles
 * keeping calm 
 * slow going on getting funding budgets out
 * not having a US bank account
+* SP email hour - emails only from Sam :-/
 * ...
 
 Successes
