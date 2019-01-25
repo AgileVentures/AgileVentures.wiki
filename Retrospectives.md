@@ -1,3 +1,4 @@
+* [25th January 2019](2019-01-25-Retrospective)
 * [18th January 2019](2019-01-18-Retrospective)
 * [11th January 2019](2019-01-11-Retrospective)
 * [4th January 2019](2019-01-04-Retrospective)
