@@ -27,6 +27,7 @@ Struggles
 * slow going on getting funding budgets out
 * not having a US bank account
 * SP email hour - emails only from Sam :-/
+* can't find harrow womens centre domains in godaddy ...
 * ...
 
 Successes
@@ -39,6 +40,7 @@ Successes
 * paypal fix out (not doubly checked?)
 * great webdev mob and another person inquiring about joining
 * possibility of funding from harrow womens centre
+* cancelled meetup and wix charges
 * ...
 
 Suggestions
