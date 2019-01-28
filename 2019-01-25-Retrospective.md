@@ -90,8 +90,8 @@ Suggestions
 Action Items
 ------------
 
-* (sam) reach out to federico/matt to get emails to the SP
-* (sam) get others SP
+* (sam) reach out to federico/matt to get emails to the SP, if no one joining in
+* (sam) get others (outside AV) on point running the SP email hour
 * (???) missing documentation from projects
   - metplus (how to setup with postgresql)
     - did not define which version of psql was being used
@@ -104,6 +104,7 @@ Action Items
   - bit.ly/pair-with-sam
   - bit.ly/pair-with-matt
 * (sam) finish the outreach mentor onboarding relating to f2f
+* (matt) rip the new retro podcast OR document how so others can do it OR automate it
 * ...
 
 
