@@ -1,3 +1,11 @@
+* [8th February 2019](2019-02-08-Scrum)
+* [7th February 2019](2019-02-07-Scrum)
+* [6th February 2019](2019-02-06-Scrum)
+* [5th February 2019](2019-02-05-Scrum)
+* [4th February 2019](2019-02-04-Scrum)
+
+***
+
 * [1st February 2019](2019-02-01-Scrum)
 * [31st January 2019](2019-01-31-Scrum)
 * [30th January 2019](2019-01-30-Scrum)
@@ -5,6 +13,7 @@
 * [28th January 2019](2019-01-28-Scrum)
 
 ***
+
 * [25th January 2019](2019-01-25-Scrum)
 * [24th January 2019](2019-01-24-Scrum)
 * [23rd January 2019](2019-01-23-Scrum)
