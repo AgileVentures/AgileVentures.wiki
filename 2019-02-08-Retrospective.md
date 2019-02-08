@@ -33,13 +33,29 @@ Struggles
 ---------
 * poor impulse control
 * overly defensive communication
+* codio
+* rspec-core
+* covering the mobs
+* working through the outreach mentor admin stuff
+* health/burn-out
+* active members stepping 
+* paypal complexity
+* endless stuff
 * ...
 
 Successes
 ---------
+* NHS wiki getting started pages
+* deploying the recently changed/created NHS-wiki 
 * four funding budgets submitted
 * active Social Prescribing email hour
 * HC folks seem happy
+* Onboarding new sponsored members
+* paypal stuff for websiteone
+* other websiteone PR
+* microservices mob
+* webdev mob
+* endless stuff
 * ...
 
 Suggestions
