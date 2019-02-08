@@ -1,7 +1,7 @@
 Previous Action Items
 ------------------------
 
-* make a sprint plan for January?
+* make a sprint plan
   - possible sprint topics
     - local support/charity api
     - human connection sprint
@@ -11,23 +11,18 @@ Previous Action Items
   - possible dates
     - 14th Jan admin/payments/newsletter
     - 28th Jan admin/payments
-    - 11th Feb human connection(?) nhs? charity commission?
+    - 11th Feb NHS
+    - 25th Feb human connection
 
-* (sam) reach out to federico/matt to get emails to the SP, if no one joining in
-* (sam) get others (outside AV) on point running the SP email hour
+* (sam) get others (outside AV) on point running the SP email hour DONE
 * (???) missing documentation from projects
   - metplus (how to setup with postgresql)
     - did not define which version of psql was being used
   - projects should include information about how to set up on c9 (particularly for windows users)
   - projects should be dockerized
-  - [something else from federico]
-* (matt) coordinate with Federico for more pairing
-  - Tue/Thu/Fri 6pm/7pm UTC
-  - bit.ly/pair-with-federico
-  - bit.ly/pair-with-sam
-  - bit.ly/pair-with-matt
-* (sam) finish the outreach mentor onboarding relating to f2f
-* (matt) rip the new retro podcast OR document how so others can do it OR automate it
+* (matt) coordinate with Federico for more pairing DONE
+* (sam) finish the outreach mentor onboarding relating to f2f ONGOING
+* (matt) rip the new retro podcast OR document how so others can do it OR automate it ONGOING
 
 Struggles
 ---------
@@ -38,9 +33,11 @@ Struggles
 * covering the mobs
 * working through the outreach mentor admin stuff
 * health/burn-out
-* active members stepping 
-* paypal complexity
+  - no exercise
+* active members stepping down
+* paypal complexity (testing)
 * endless stuff
+* metplus
 * ...
 
 Successes
@@ -56,16 +53,24 @@ Successes
 * microservices mob
 * webdev mob
 * endless stuff
+* charity commission API
 * ...
 
 Suggestions
 -----------
 * relax
+* let it go
+  - give space around getting features delivered
+  - take the long view
+* celebrate the little wins
 * ...
 
 
 Action Items
 ------------
+* devops google forever free cloud platform
+  - microvms are free
+  - try getting a small app on there
 * ...
 
 
