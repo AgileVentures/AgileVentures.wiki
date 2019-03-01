@@ -6,18 +6,33 @@ Previous Action Items
 Struggles
 ---------
 * health
+* lack of sleep
+* absence of sprint session on thursday
+* testing in vuejs (actually problem with HC styleguide)
+* pairing sessions derailed with debugging side issues
+* steps to get cypress tests working
+* can't create meetup group events
 * ...
 
 Successes
 ---------
 * Got HC backend working
-* nhswiki progress
+* PR for backed unit test on HC
+  - pairing with greg good
+* nhswiki progress (productive sprint) +1
 * devops progress
+* success in getting women's centre emails setup
+* netlifyCMS working
+* nhs/hlp report done
+* rspec progress
 * ...
 
 Suggestions
 -----------
 * get all mobs and code kick off in meetup
+* retrospectives for HC
+* stop using hangouts
+* use .dev domains to showcase work
 * ...
 
 Action Items
