@@ -1,7 +1,8 @@
 Previous Action Items
 ---------------------
 * (sam) get all mobs and code kick off events in [meetup group](https://www.meetup.com/remote-pair-programming/)
-* (matt) reply HC folks cc-ing sam about potential time conflicts
+  - group expiring on March 14th 
+* (matt) reply HC folks cc-ing sam about potential time conflicts DONE
 * (sam) sort out meetup accounts
 
 Struggles
@@ -11,9 +12,10 @@ Struggles
 * screenshare in hangouts not working, or jitsy
 * still unclear what endpoint to go to with dockerfile for wso-fe
 * not much sleep
-* deploying wso-fe where wanted to (dokku?) working on now but hmm ....
+* deploying wso-fe where wanted to (dokku?) working on 'now' but hmm ....
 * wso-fe signing in oauth seems hard
-* HC meetings
+* HC meetings and AV meeting organisation
+* listening to retros
 * blocking
 * component testing in HC (styleguide)
 * IE11
@@ -33,6 +35,9 @@ Successes
 * pairing with marian
 * caught up with Alvaro
 * good commmunity meeting on monday
+* Nataliyah upgraded
+* federico azure step forward
+* Matt contract till Aug 1st
 * ...
 
 Suggestions
@@ -44,6 +49,7 @@ Suggestions
 
 Action Items
 -----
+* (sam) get HC meeting organisation proposal to robert.
 * ...
 
 Ongoing Pain Points
