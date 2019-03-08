@@ -6,14 +6,40 @@ Previous Action Items
 
 Struggles
 ---------
+* VS code issues
+* vmware/vagrant/ubuntu
+* screenshare in hangouts not working, or jitsy
+* still unclear what endpoint to go to with dockerfile for wso-fe
+* not much sleep
+* deploying wso-fe where wanted to (dokku?) working on now but hmm ....
+* wso-fe signing in oauth seems hard
+* HC meetings
+* blocking
+* component testing in HC (styleguide)
+* IE11
+* getting to sleep too late
 * ...
 
 Successes
 ---------
+* firefox worked for screenshare 
+* webdev mob
+* SP email hour
+* can log in to rails interface on wso-fe branch
+* good HC contributions
+* good NHS wiki contributions
+* devops (projectgreeterbot)
+* anvil presentation
+* pairing with marian
+* caught up with Alvaro
+* good commmunity meeting on monday
 * ...
 
 Suggestions
 -----------
+* promote HC sprint for next week (including installfest)
+* put ubuntu on system, or split windows/unbuntu
+* do proposal for HC
 * ...
 
 Action Items
