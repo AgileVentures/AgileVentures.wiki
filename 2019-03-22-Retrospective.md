@@ -14,6 +14,7 @@ Struggles
 * missing people (e.g. can't get to the same meeting)
 * ruby readline strangeness
 * neo4j/docker struggles
+* sharing video and hangout links
 * ...
 
 Successes
@@ -23,6 +24,9 @@ Successes
 * good metplus client meeting
 * great pairing with Ben on Python
 * found Charity commission API?!
+* studying success
+* managing time well (pluralsight course on procrastination "increasing productivity beating procrastination")
+  - https://app.pluralsight.com/library/courses/increasing-productivity-beating-procrastination/table-of-contents
 * ...
 
 Suggestions
