@@ -8,14 +8,26 @@ Previous Action Items
 
 Struggles
 ---------
+* not enough money personally and professionally
+* stress from older browser compatibility
+* too many meetings
+* missing people (e.g. can't get to the same meeting)
+* ruby readline strangeness
+* neo4j/docker struggles
 * ...
 
 Successes
 ---------
+* successful release of wiki interactive map
+* good meeting with new KCSC client
+* good metplus client meeting
+* great pairing with Ben on Python
+* found Charity commission API?!
 * ...
 
 Suggestions
 -----------
+* focus on leaking boat issues for a while and not worry about hosting costs too much
 * ...
 
 Action Items
