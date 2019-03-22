@@ -1,8 +1,8 @@
 Previous Action Items
 ---------------------
-* (sam) get all mobs and code kick off events in [meetup group](https://www.meetup.com/remote-pair-programming/) ONGOING
+* (sam) get all mobs events in [meetup group](https://www.meetup.com/remote-pair-programming/) ONGOING
 * (sam) half year review on retros - work out what action items we completed
-* (sam/matt) migrate more stuff from azure to google cloud
+* (sam/matt) migrate more stuff from azure to google cloud ONGOING
 * (sam/matt) devops sprint
 * (???) consume podcasts on double speed
 
@@ -15,6 +15,10 @@ Struggles
 * ruby readline strangeness
 * neo4j/docker struggles
 * sharing video and hangout links
+* not enough time coding (due to travel to many meetups)
+* GCP not as forever free as we had hoped
+* GCP https letsecncrypt issue
+* lack of clarity of the timeframe for when mono/multi change would happen in HC
 * ...
 
 Successes
@@ -23,19 +27,31 @@ Successes
 * good meeting with new KCSC client
 * good metplus client meeting
 * great pairing with Ben on Python
-* found Charity commission API?!
-* studying success
+* found official Charity commission API?!
+  - Alvaro is awesome!
+* studying success on redux
 * managing time well (pluralsight course on procrastination "increasing productivity beating procrastination")
   - https://app.pluralsight.com/library/courses/increasing-productivity-beating-procrastination/table-of-contents
+* more folks joining wanting to help the wso-fe
+* slack invite link working
 * ...
 
 Suggestions
 -----------
 * focus on leaking boat issues for a while and not worry about hosting costs too much
+  - slack notifications? (public and private events)
+  - mentors outreach
+* consider sprint focus for next week based on new learnings
+  - NHS wiki sprint (content work)
+  - KCSC asset sprint (prototyping work)
+  - slack notifications
+  - devops - migration to GCP
 * ...
 
 Action Items
 -----
+* (matt) get clarity from Google about GCP - mailing list? forum?
+* (sam/matt) decide on sprint on Monday
 * ...
 
 Ongoing Pain Points
