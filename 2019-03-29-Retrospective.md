@@ -10,14 +10,28 @@ Previous Action Items
 
 Struggles
 ---------
+* health
+* SP email hour
+* bringing in more funds
+* individual financial support 
+* time management
+* communication
 * ...
 
 Successes
 ---------
+* deployed WSO 
+* deployed NHSWiki stuff
+* folks from meetup.com
+* started white-labelling LocalSupport
+* folks enthusiastic about react
+* Nataliyah and Abedllani doing well
+* Mike doing loads
 * ...
 
 Suggestions
 -----------
+* talk with Human Connection about more funds
 * ...
 
 Action Items
