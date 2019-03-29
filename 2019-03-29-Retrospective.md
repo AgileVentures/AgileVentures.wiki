@@ -1,9 +1,9 @@
 Previous Action Items
 ---------------------
-* (sam) get all mobs events in [meetup group](https://www.meetup.com/remote-pair-programming/) ONGOING
+* (sam/matt) get all mobs events in [meetup group](https://www.meetup.com/remote-pair-programming/) ONGOING
 * (sam) half year review on retros - work out what action items we completed
 * (sam/matt) migrate more stuff from azure to google cloud ONGOING
-* (sam/matt) devops sprint
+* (sam/matt) devops sprint :-(
 * (???) consume podcasts on double speed
 * (matt) get clarity from Google about GCP - mailing list? forum?
 * (sam/matt) decide on sprint on Monday
@@ -25,8 +25,10 @@ Successes
 * folks from meetup.com
 * started white-labelling LocalSupport
 * folks enthusiastic about react
-* Nataliyah and Abedllani doing well
+* Nataliyah and Abdellani doing well
 * Mike doing loads
+* Meeting trustees
+* edit on the wiki from a random stakeholder
 * ...
 
 Suggestions
@@ -36,6 +38,9 @@ Suggestions
 
 Action Items
 -----
+* (sam) ask Robert do you need more of our time on HC
+* (sam) help matt feel comfortable deployed wso
+* (sam/matt) review the high level board
 * ...
 
 Ongoing Pain Points
