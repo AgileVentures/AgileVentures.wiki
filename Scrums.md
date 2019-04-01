@@ -1,4 +1,13 @@
 
+
+* [5th April 2019](2019-04-05-Scrum)
+* [4th April 2019](2019-04-04-Scrum)
+* [3rd April 2019](2019-04-03-Scrum)
+* [2nd April 2019](2019-04-02-Scrum)
+* [1st April 2019](2019-04-01-Scrum)
+
+***
+
 * [29th March 2019](2019-03-29-Scrum)
 * [28th March 2019](2019-03-28-Scrum)
 * [27th March 2019](2019-03-27-Scrum)
