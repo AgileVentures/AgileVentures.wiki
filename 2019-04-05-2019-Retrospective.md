@@ -70,10 +70,13 @@ Proposals
   - avoid being defensive
   - https://frontside.io/podcast/team-collaboration-with-jacob-stoebel
   - https://lizlerman.com/critical-response-process/
-* sprint plan
-* find other ways to mix it up
+* sprint plan --> KCSC?
+* find other ways to mix it up (AV processes)
 * moving more things back an hour
-* drop the existing rails site
+* dropping the existing rails site
+  - new rails backend (how long? blocks? no merging work)  --> 3 months
+  - existing rails backend with react support (oauth block, merging work, how long?) --> 2 months
+* mentor outreach program?
 * ...
 
 Action Items
