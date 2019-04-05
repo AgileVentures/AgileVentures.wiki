@@ -11,16 +11,43 @@ Previous Action Items
 * (sam) help matt feel comfortable deployed wso
 * (sam/matt) review the high level board
 
-Struggles
----------
-* ...
-
-Successes
----------
-* ...
-
-Suggestions
+Problematic
 -----------
+* verbosity
+* communication
+  - adversarial
+  - about Human Connection meetings
+* lack of money
+  - generates anxiety, which affects descision making
+* no time to fill out the google sponsorship form
+* time change
+  - annoyance
+* wed/thurs much too busy
+  - no time to eat
+  - can't get to the beach
+* HC debugging
+* HC team composition
+* conflicted about HWC and webdev mob
+* ...
+
+Positive
+---------
+* geocoding progress
+* white label progress
+* wso-fe looking good
+  - events functionality creation
+* more folks working on wso-fe
+* rails backend progress
+* wso deploy on Monday
+* mobs
+  - react mob person came from meetup (Andrew)
+  - microservices
+* ...
+
+Proposals
+-----------
+* find other ways to mix it up
+* moving more things back an hour
 * ...
 
 Action Items
