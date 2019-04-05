@@ -7,51 +7,78 @@ Previous Action Items
 * (???) consume podcasts on double speed
 * (matt) get clarity from Google about GCP - mailing list? forum?
 * (sam/matt) decide on sprint on Monday
-* (sam) ask Robert do you need more of our time on HC
-* (sam) help matt feel comfortable deployed wso
-* (sam/matt) review the high level board
+* (sam) ask Robert do you need more of our time on HC ONGOING
+* (sam) help matt feel comfortable deployed wso DONE
+* (sam/matt) review the high level board ONGOING
 
 Problematic
 -----------
 * verbosity
+  - lag in hangouts
 * communication
   - adversarial
   - about Human Connection meetings
 * lack of money
-  - generates anxiety, which affects descision making
+  - generates anxiety, which affects decision making
+  - Conflicted about Harrow Womens Centre and webdev mob
 * no time to fill out the google sponsorship form
 * time change
   - annoyance
 * wed/thurs much too busy
   - no time to eat
   - can't get to the beach
-* HC debugging
-* HC team composition
-* conflicted about HWC and webdev mob
+* Human Connection debugging
+  - ticket on the image URL rewrites
+* Human Connection team composition
+* less Mike
+* not sure where to look to find ways to help
+   - may be difficult to get back involved if you've been away for a while
+* OAuth backend struggles
 * ...
 
 Positive
 ---------
 * geocoding progress
-* white label progress
+* white label localsupport progress
 * wso-fe looking good
-  - events functionality creation
+  - events creation functionality 
 * more folks working on wso-fe
-* rails backend progress
+* rails backend progress (slack )
 * wso deploy on Monday
 * mobs
   - react mob person came from meetup (Andrew)
   - microservices
+* sam pairing with mike
+* matt pairing with stella
+* feeling comfortable 
+* matt's hair
+* good teamwork and collaboration
+* not sick
 * ...
 
 Proposals
 -----------
+* board for tickets 
+  - ideally all tickets in one board
+    - exclude sensitive information
+    - is there some way to pull in things from other boards into our top level trello
+  - https://trello.com/b/ZlmGTgJu/agileventures not sufficient?
+  - could we have something in individual AV user pages to let people know what they could start working on?  See what StackOverflow does with review queues
+  - could it just be a link to the trello on the home page, or the individual user page
+* promote positive communication
+  - avoid attacking
+  - avoid being defensive
+  - https://frontside.io/podcast/team-collaboration-with-jacob-stoebel
+  - https://lizlerman.com/critical-response-process/
+* sprint plan
 * find other ways to mix it up
 * moving more things back an hour
+* drop the existing rails site
 * ...
 
 Action Items
 -----
+* (matt) ensure to run the slack channel update script when deploying on monday
 * ...
 
 Ongoing Pain Points
