@@ -1,5 +1,13 @@
 
 
+
+* [19th April 2019](2019-04-19-Scrum)
+* [18th April 2019](2019-04-18-Scrum)
+* [17th April 2019](2019-04-17-Scrum)
+* [16th April 2019](2019-04-16-Scrum)
+* [15th April 2019](2019-04-15-Scrum)
+
+***
 * [12th April 2019](2019-04-12-Scrum)
 * [11th April 2019](2019-04-11-Scrum)
 * [10th April 2019](2019-04-10-Scrum)
