@@ -15,6 +15,7 @@ Problematic
   - trouble on dokku/azure
 * waffle is gone
 * python/flask mob not well attended
+* WSO paypal ticket(testing proving difficult)
 * ...
 
 Positive
