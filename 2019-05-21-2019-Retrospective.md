@@ -9,17 +9,23 @@ Previous Action Items
 
 Problematic
 -----------
-* 
+* topoJSON
+* lack of coders for Metplus
+* Harrow womens centre lack of resources
+* no progress from GLA
 * ...
 
 Positive
 ---------
-* 
+* GeoJSON for the KCSC
+* Monday devops flow
+* Human Connection progress
+* active SP hour
 * ...
 
 Proposals
 -----------
-
+* 
 * ...
 
 Action Items
