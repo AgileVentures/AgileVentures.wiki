@@ -2,35 +2,63 @@ Previous Action Items
 ---------------------
 * (sam/matt) get all mobs events in [meetup group](https://www.meetup.com/remote-pair-programming/) ONGOING
 * (sam/matt) migrate more stuff from azure to google cloud ONGOING
-* (matt) get clarity from Google about GCP - mailing list? forum?
-  - one microvm for free per account for each area availble in US maybe?
-  - (matt) should check our credits
-* (Matt) add ticket to WSO frontend
+* (Matt) add ticket to WSO frontend ONGOING
 
 Problematic
 -----------
-* topoJSON
+* topoJSON (running on heroku)
 * lack of coders for Metplus
 * Harrow womens centre lack of resources
-* no progress from GLA
+* no progress from GLA in terms of funding
+* missing important sporting events
+* WSO-FE not reliably deployed at the moment
+  - trouble on dokku/azure
+* waffle is gone
+* python/flask mob not well attended
 * ...
 
 Positive
 ---------
+* AgileDev mob review the topoJSON +1
 * GeoJSON for the KCSC
+* WebDev mob - css preprocessors +1
 * Monday devops flow
 * Human Connection progress
 * active SP hour
+  - delegation
+* morning retrospectives
+* folks coming in via the meetup group e.g. to the react mob
+* data structure studies going well
+* elixir mob - got first GraphQL queries running
+* good progress in weekend collaboration Sing For Needs
+  - user personas from Peter
+  - new mockups are out
 * ...
 
 Proposals
 -----------
-* 
+* move WebSiteOne off waffle
+  -> github projects
+  -> zenhub
+* move the elixir mob an hour later
+* move the python/flask mob an hour later
+* would Nick like to put his mobs in meetup
+* agile dev mob in the meetup?
+* human connection events in the meetup?
+* vuejs mob on wednesdays
+* new professional development mob
+* hackathon for the weekend after next
+  - one year anniversary of weekend collaboration
+* podcasts elixir NHS
+  - https://soundcloud.com/elixirtalk/episode-144-feat-martin-sumner-riak-and-erlang-at-the-nhs
 * ...
 
 Action Items
 -----
-
+* (matt/mike/peter/?) plan hackathon
+* (matt) put professional development mob in the calendar
+* (matt/mike/nick) move mobs to times that work for organisers and regulars
+* (sam) talk to nick about meetup
 * ...
 
 Ongoing Pain Points
