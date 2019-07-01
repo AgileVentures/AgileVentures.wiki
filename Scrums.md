@@ -1,8 +1,16 @@
-* [28st June 2019](2019-06-21-Scrum)
-* [27th June 2019](2019-06-20-Scrum)
-* [26th June 2019](2019-06-19-Scrum)
-* [25th June 2019](2019-06-18-Scrum)
-* [24th June 2019](2019-06-17-Scrum)
+
+* [05th July 2019](2019-07-05-Scrum)
+* [04th July 2019](2019-07-04-Scrum)
+* [03rd July 2019](2019-07-03-Scrum)
+* [02nd July 2019](2019-07-02-Scrum)
+* [01st July 2019](2019-07-01-Scrum)
+
+***
+* [28st June 2019](2019-06-28-Scrum)
+* [27th June 2019](2019-06-27-Scrum)
+* [26th June 2019](2019-06-26-Scrum)
+* [25th June 2019](2019-06-25-Scrum)
+* [24th June 2019](2019-06-24-Scrum)
 
 ***
 
