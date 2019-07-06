@@ -1,4 +1,10 @@
+* [12th July 2019](2019-07-12-Scrum)
+* [11th July 2019](2019-07-11-Scrum)
+* [10th July 2019](2019-07-10-Scrum)
+* [09th July 2019](2019-07-09-Scrum)
+* [08th July 2019](2019-07-08-Scrum)
 
+***
 * [05th July 2019](2019-07-05-Scrum)
 * [04th July 2019](2019-07-04-Scrum)
 * [03rd July 2019](2019-07-03-Scrum)
