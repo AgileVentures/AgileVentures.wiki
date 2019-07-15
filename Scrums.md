@@ -1,3 +1,10 @@
+* [19th July 2019](2019-07-19-Scrum)
+* [18th July 2019](2019-07-18-Scrum)
+* [17th July 2019](2019-07-17-Scrum)
+* [16th July 2019](2019-07-16-Scrum)
+* [15th July 2019](2019-07-15-Scrum)
+
+***
 * [12th July 2019](2019-07-12-Scrum)
 * [11th July 2019](2019-07-11-Scrum)
 * [10th July 2019](2019-07-10-Scrum)
