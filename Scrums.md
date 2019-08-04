@@ -1,4 +1,10 @@
+* [9th August 2019](2019-08-09-Scrum)
+* [8th August 2019](2019-08-07-Scrum)
+* [7th August 2019](2019-08-06-Scrum)
+* [6th August 2019](2019-08-05-Scrum)
+* [5th August 2019](2019-08-04-Scrum)
 
+***
 * [2nd August 2019](2019-08-02-Scrum)
 * [1st August 2019](2019-08-01-Scrum)
 * [31st July 2019](2019-07-31-Scrum)
