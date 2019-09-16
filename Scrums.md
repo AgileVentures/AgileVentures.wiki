@@ -1,3 +1,10 @@
+* [20th September 2019](2019-09-13-Scrum)
+* [19th September 2019](2019-09-12-Scrum)
+* [18th September 2019](2019-09-11-Scrum)
+* [17th September 2019](2019-09-10-Scrum)
+* [16th September 2019](2019-09-09-Scrum)
+
+***
 * [13th September 2019](2019-09-13-Scrum)
 * [12th September 2019](2019-09-12-Scrum)
 * [11th September 2019](2019-09-11-Scrum)
@@ -5,7 +12,6 @@
 * [9th September 2019](2019-09-09-Scrum)
 
 ***
-
 * [6th September 2019](2019-09-06-Scrum)
 * [5th September 2019](2019-09-05-Scrum)
 * [4th September 2019](2019-09-04-Scrum)
