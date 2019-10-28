@@ -1,3 +1,10 @@
+* [1st October 2019](2019-11-01-Scrum)
+* [31st October 2019](2019-11-31-Scrum)
+* [30th October 2019](2019-10-30-Scrum)
+* [29th October 2019](2019-10-29-Scrum)
+* [28th October 2019](2019-10-28-Scrum)
+
+***
 * [25th October 2019](2019-10-25-Scrum)
 * [24th October 2019](2019-10-24-Scrum)
 * [23rd October 2019](2019-10-23-Scrum)
