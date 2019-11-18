@@ -1,3 +1,10 @@
+* [22nd November 2019](2019-11-22-Scrum)
+* [21st November 2019](2019-11-21-Scrum)
+* [20th November 2019](2019-11-20-Scrum)
+* [19th November 2019](2019-11-19-Scrum)
+* [18th November 2019](2019-11-18-Scrum)
+
+***
 * [15th November 2019](2019-11-15-Scrum)
 * [14th November 2019](2019-11-14-Scrum)
 * [13th November 2019](2019-11-13-Scrum)
