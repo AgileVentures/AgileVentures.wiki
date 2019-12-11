@@ -1,4 +1,12 @@
 ***
+* [13th December 2019](2019-12-06-Scrum)
+* [12th December 2019](2019-12-05-Scrum)
+* [11th December 2019](2019-12-04-Scrum)
+* [10th December 2019](2019-12-03-Scrum)
+* [09th December 2019](2019-12-02-Scrum)
+
+
+***
 * [06th December 2019](2019-12-06-Scrum)
 * [05th December 2019](2019-12-05-Scrum)
 * [04th December 2019](2019-12-04-Scrum)
