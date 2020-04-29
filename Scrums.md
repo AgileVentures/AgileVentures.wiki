@@ -1,4 +1,11 @@
 ***
+* [27th April 2020](2020-04-27-Scrum)
+* [28th April 2020](2020-04-28-Scrum)
+* [29th April 2020](2020-04-29-Scrum)
+* [30th April 2020](2020-04-30-Scrum)
+* [01st May 2020](2020-05-01-Scrum)
+
+***
 * [20th April 2020](2020-04-20-Scrum)
 * [21st April 2020](2020-04-21-Scrum)
 * [22nd April 2020](2020-04-22-Scrum)
