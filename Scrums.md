@@ -1,4 +1,11 @@
 ***
+* [02nd November 2020](2020-11-02-Scrum)
+* [03rd November 2020](2020-11-03-Scrum)
+* [04th November 2020](2020-11-04-Scrum)
+* [05th November 2020](2020-11-05-Scrum)
+* [06th November 2020](2020-11-06-Scrum)
+
+***
 * [08th June 2020](2020-06-08-Scrum)
 * [09th June 2020](2020-06-09-Scrum)
 * [10th June 2020](2020-06-10-Scrum)
