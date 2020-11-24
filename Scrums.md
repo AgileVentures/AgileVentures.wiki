@@ -1,4 +1,11 @@
 ***
+* [23rd November 2020](2020-11-23-Scrum)
+* [24th November 2020](2020-11-24-Scrum)
+* [25th November 2020](2020-11-25-Scrum)
+* [26th November 2020](2020-11-26-Scrum)
+* [27th November 2020](2020-11-27-Scrum)
+
+***
 * [16th November 2020](2020-11-16-Scrum)
 * [17th November 2020](2020-11-17-Scrum)
 * [18th November 2020](2020-11-18-Scrum)
